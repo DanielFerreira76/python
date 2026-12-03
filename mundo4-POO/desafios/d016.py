@@ -1,12 +1,15 @@
+from rich import print
+from rich import inspect
+
 class Funcionario:
-    def __init__(self, nome, setor, cargo, empresa='Curso em Vídeo'):
+    empresa = 'Curso em Vídeo'
+    def __init__(self, nome, setor, cargo):
         self.nome = nome
         self.setor = setor
         self.cargo = cargo
-        self.empresa = empresa
 
-    def apresentacao(self):
-        return f"Olá, me chamo {self.nome} e sou {self.cargo} do setor {self.setor} da empresa {self.empresa}"
+    def apresentacao(self) -> str:
+        return f":handshake: Olá, me chamo [blue]{self.nome}[/blue] e sou {self.cargo} do setor {self.setor} da empresa {self.__class__.empresa}"
 
 p1 = Funcionario('Daniel', 'web', 'programador')
 print(p1.apresentacao())
