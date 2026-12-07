@@ -97,7 +97,6 @@ python/
 ├── mundo3/
 │
 └── mundo4-POO/
-    └── aulas/
 
 ```
 
