@@ -12,10 +12,10 @@ class Gamer:
         self.favoritos.sort()
 
     def ficha(self):
-        conteudo = f"Nome real: {self.nome}\nJogos favoritos:"
+        conteudo = f"Nome real: [green]{self.nome}[/]\nJogos favoritos:"
         for a in self.favoritos:
             conteudo += f"\n:video_game: [blue]{a}[/]"
-        tabela = Panel(conteudo, title=f"Jogador: {self.nickname}")
+        tabela = Panel(conteudo, title=f"[bold green]Jogador: {self.nickname}[/]", width=50)
         print(tabela)
 
 p1 = Gamer("Daniel", "Chico Rato")
