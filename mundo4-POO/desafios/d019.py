@@ -12,8 +12,11 @@ class Livro:
         for p in range(0, qtd):
             if not self.fim():
                 self.pagina_atual += 1
+                print(f"Pág. {self.pagina_atual} :arrow_forward: ", end='')
                 c += 1
-                print(f"Pág. {self.pagina_atual} :arrow_foward: ", end='')
+        print(f"[blue]Foram passadas {c} páginas, agora a [yellow]página {self.pagina_atual}[/] está aberta[/blue]")
+        if self.fim():
+            print(f":closed_book: [red]Chegou ao final do livro [green]{self.titulo}[/][/red]")
 
     def fim(self) -> bool:
         if self.pagina_atual == self.numero_de_paginas:
@@ -21,5 +24,7 @@ class Livro:
         else:
             return False
 
-livro1 = Livro('A História do Marnhão', 2)
-livro1.avancar_paginas()
+livro1 = Livro('A História do Maranhão', 20)
+livro1.avancar_paginas(4)
+livro1.avancar_paginas(10)
+livro1.avancar_paginas(7)
